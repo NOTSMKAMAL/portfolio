@@ -1,0 +1,19 @@
+# agent-framework: secrets and backups (SEC-1, SEC-3)
+.env
+.env.*
+!.env.example
+*.secret.local
+*.pem
+*.p8
+*.p12
+*.key
+*.bak
+
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+/assets/photo.jpg
